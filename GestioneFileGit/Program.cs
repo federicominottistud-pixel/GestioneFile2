@@ -15,7 +15,7 @@ namespace GestioneFileGit
 
             Writer w = new Writer(path);
 
-            w.ScriviFile();
+            w.WriteFile();
 
             Console.WriteLine("Operazione completata");
         }
